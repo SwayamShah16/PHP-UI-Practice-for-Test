@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: white;
+            color: black;
+        }
+        .night{
+            display: none;
+        }
+        .morning{
+            display: block;
+        }
+        @media(prefers-color-scheme: dark){
+            body{
+                background-color: black;
+                color: white;
+            }
+            .morning{
+                display: none;
+            }
+            .night{
+                display: block;
+            }
+        }
+    </style>
+    
+</head>
+<body>
+    <h3 class="morning">Good morning</h3>
+
+    <p class="night">Good Night</p>
+</body>
+</html>
