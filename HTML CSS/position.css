@@ -1,0 +1,44 @@
+body{
+    margin: 0px;
+}
+.navbar{
+    top: 0px;
+    position: fixed;
+    height: 50px;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    background-color: antiquewhite;
+    z-index: 2;
+    padding: 10px;
+}
+.box1{
+    z-index: 1;
+    position: relative;
+    height: 300px;
+    width: 100%;
+    margin-top: 70px;
+    background-color: aquamarine;
+}
+.box2{
+    position: absolute;
+    height: 140px;
+    width: 400px;
+    left: 400px;
+    background-color: brown;
+    border: 10px black double;
+}
+.sticker{
+    position: sticky;
+    height: 20px;
+    width: 20px;
+    margin-left: 1200px;
+    top:20px;
+    z-index: 2;
+    background-color: cadetblue;
+}
+.footer{
+    position: static;
+    text-align: center;
+
+}
