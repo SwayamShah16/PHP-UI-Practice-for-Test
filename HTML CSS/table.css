@@ -1,0 +1,47 @@
+body{
+    margin: 0px;
+    background: linear-gradient(120deg,red,orange,yellow,green,blue,violet);
+    animation: gd 10s ease infinite;
+    background-repeat: no-repeat;
+    background-size: 400% 400%;
+}
+table{
+    border: 3px black double;
+    border-radius: 20px;
+    margin-left: 450px;
+    margin-top: 150px;
+    outline: 10px double red;
+    box-shadow: 20px 20px 10px black;
+    padding: 100px;
+    background-color: antiquewhite;
+}
+
+@keyframes gd{
+    0%,100%{
+        background-position: 0% 50%;
+    }
+    50%{
+        background-position: 100%;
+    }
+}
+
+td{
+    padding: 20px;
+}
+
+tr:nth-child(odd){
+    background-color: brown;
+}
+
+td::before{
+    content: ' . ';
+}
+
+td:hover{
+    transition: transform 2s ease;
+    /* transform: translate(20px);
+    transform: rotateX(360deg); 
+    transform: rotateY(360deg);
+    transform: rotateZ(120deg); */
+    transform: scale(1.5);
+}
