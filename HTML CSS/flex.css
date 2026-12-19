@@ -1,0 +1,161 @@
+.container{
+    height: 300px;
+    width:1000px;
+    display: flex;
+    flex-direction: row;
+    margin: 20px;
+    padding: 50px;
+}
+.box{
+    height: 50px;
+    width: 50px;
+    margin: 20px;
+    padding: 10px;
+}
+.container1{
+    height: 300px;
+    width:1000px;
+    display: flex;
+    flex-direction: column;
+    margin: 20px;
+    padding: 50px;
+}
+.container2{
+    height: 300px;
+    width:1000px;
+    display: flex;
+    flex-direction: row-reverse;
+    margin: 20px;
+    padding: 50px;
+}
+.container3{
+    height: 300px;
+    width:1000px;
+    display: flex;
+    flex-direction: column-reverse;
+    margin: 20px;
+    padding: 50px;
+}
+.container4{
+    height: 300px;
+    width:1000px;
+    display: flex;
+    justify-content: flex-start;
+    margin: 20px;
+    padding: 50px;
+}
+.container5{
+    height: 300px;
+    width:1000px;
+    display: flex;
+    justify-content: flex-end;
+    margin: 20px;
+    padding: 50px;
+}
+.container6{
+    height: 300px;
+    width:1000px;
+    display: flex;
+    justify-content: center;
+    margin: 20px;
+    padding: 50px;
+}
+.container7{
+    height: 300px;
+    width:1000px;
+    display: flex;
+    justify-content: space-around;
+    margin: 20px;
+    padding: 50px;
+}
+.container8{
+    height: 300px;
+    width:1000px;
+    display: flex;
+    justify-content: space-evenly;
+    margin: 20px;
+    padding: 50px;
+}
+.container9{
+    height: 300px;
+    width:1000px;
+    display: flex;
+    justify-content: space-between;
+    margin: 20px;
+    padding: 50px;
+}
+.container10{
+    height: 300px;
+    width:1000px;
+    display: flex;
+    align-items: flex-start;
+    margin: 20px;
+    padding: 50px;
+}
+.container11{
+    height: 300px;
+    width:1000px;
+    display: flex;
+    align-items: flex-end;
+    margin: 20px;
+    padding: 50px;
+}
+.container12{
+    height: 300px;
+    width:1000px;
+    display: flex;
+    align-items: center;
+    margin: 20px;
+    padding: 50px;
+}
+.container13{
+    height: 300px;
+    width:1000px;
+    display: flex;
+    align-items: stretch;
+    margin: 20px;
+    padding: 50px;
+}
+.box1{
+    width: 50px;
+    margin: 20px;
+    padding: 10px;
+}
+.container14{
+    height: 300px;
+    width:1000px;
+    display: flex;
+    margin: 20px;
+    padding: 50px;
+}
+.container15{
+    height: 300px;
+    width:1000px;
+    display: flex;
+    margin: 20px;
+    padding: 50px;
+}
+.container16{
+    height: 300px;
+    width:1000px;
+    display: flex;
+    flex-wrap: nowrap;
+    margin: 20px;
+    padding: 50px;
+}
+.container17{
+    height: 300px;
+    width:1000px;
+    display: flex;
+    flex-wrap: wrap;
+    margin: 20px;
+    padding: 50px;
+}
+.container18{
+    height: 300px;
+    width:1000px;
+    display: flex;
+    flex-wrap: wrap-reverse;
+    margin: 20px;
+    padding: 50px;
+}
